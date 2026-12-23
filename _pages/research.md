@@ -6,38 +6,48 @@ description:
 nav: true
 ---
 
-<a href="#"> Power Management IC, Power Electronics </a>
+<a href="#"> 1. Power Management IC and Power Electronics </a>
 
 <ul>
-    <li> <p>Low-power power management IC for IoT sensors and edge computing</p> </li>
-    <li> <p>Fast-transient-response power management IC for mobile devices</p> </li>
-    <li> <p>Integrated voltage regulator</p> </li>
-    <li> <p>Galvanic isolation for Silicon Carbide power electronics</p> </li>
-    <li> <p>Wireless power transfer rectifier IC</p> </li>
+    <li> <p>Hybrid and multi-phase Buck converters and integrated voltage regulators (IVR) for high-performance computing</p> </li>
+    <li> <p>Fast-transient single-inductor multiple-output (SIMO) converters and low-noise low-dropout (LDO) regulators for mobile and IoT devices</p> </li>
+    <li> <p>Hybrid charge pumps and high-voltage generators in advanced CMOS nodes</p> </li>
+    <li> <p>Power factor correction (PFC), AC-DC rectifiers and near-field wireless power transfer</p> </li>
+    <li> <p>Galvanic isolators for wide-bandgap (e.g., Silicon Carbide) power electronics</p> </li>
 </ul>
 
 
-
-<a href="#"> Non-volatile Memory</a>
-
-<ul>
-    <li> <p>One-time-programmable memory for chip ID and hardware security</p> </li>
-    <li> <p>Nand flash based computing-in-memory</p> </li>
-</ul> 
-
-
-
-<a href="#"> High-speed serial links IC </a>
+<a href="#"> 2. High-Speed Wireline and Die-to-Die Transceivers </a>
 
 <ul>
-    <li> <p>Ultra-wideband wireline transceiver</p> </li>
-    <li> <p>PAM-3 transmitter for USB 4</p> </li>
+    <li> <p>Single-ended simultaneous bi-directional transceivers for die-to-die links</p> </li>
+    <li> <p>High-bandwidth memory interfaces for 3-D heterogeneous integration</p> </li>
+    <li> <p>Ultra-wideband wireline transmitters and PAM-3 signaling for USB4</p> </li>
+    <li> <p>CTLE, LFEQ and DFE equalizers for high-speed serial link receivers</p> </li>
 </ul>
 
-<a href="#"> Nano-watt power analog and mixed-signal IC </a>
+
+<a href="#"> 3. Non-Volatile Memory and Computing-in-Memory </a>
 
 <ul>
-    <li> <p>Relaxation oscillator</p> </li>
-    <li> <p>Crystal oscillator</p> </li>
-    <li> <p>Atomic clock</p> </li>
+    <li> <p>Ultra-low-voltage, in-field programmable metal-fuse and electrical-fuse one-time-programmable (OTP) memory for chip ID and hardware security</p> </li>
+    <li> <p>Logic-compatible RRAM bit-cells and high-speed sensing for near-memory computing</p> </li>
+    <li> <p>High-speed computing-in-memory circuits</p> </li>
 </ul>
+
+
+<a href="#"> 4. Clock and Timing IC </a>
+
+<ul>
+    <li> <p>MEMS and piezo-electric resonator-based oscillators and frequency synthesizers for edge computing and wireless communications</p> </li>
+    <li> <p>Nano-watt relaxation and crystal oscillators</p> </li>
+    <li> <p>Portable atomic clocks</p> </li>
+</ul>
+
+
+<a href="#"> 5. Micro-LED Display Driver IC </a>
+
+<ul>
+    <li> <p>Pixel circuits and driving ICs for ultra-high-resolution active-matrix Micro-LED displays</p> </li>
+</ul>
+

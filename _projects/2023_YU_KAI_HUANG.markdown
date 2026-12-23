@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Yu-Kai Huang
-description: 2023-2026
+description: 2023-2026, First job at Novatek
 img: /assets/img/2023_YU_KAI_HUANG.jpg
 importance: 1
 category: Alumni

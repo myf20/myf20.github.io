@@ -61,8 +61,8 @@
   type: 'ESSERC'
   abstract: ''
   pdf: example_pdf.pdf
-  html: ''
-  doi: ''
+  html: 'https://ieeexplore.ieee.org/document/11782045'
+  doi: '10.1109/ESSERC71398.2026.11782045'
 
 - key: khchen2026jssc
   year: 2026
@@ -72,7 +72,7 @@
   type: 'JSSC'
   abstract: ''
   pdf: example_pdf.pdf
-  html: ''
+  html: 'https://ieeexplore.ieee.org/document/11576048'
   doi: '10.1109/JSSC.2026.3702962'
 
 - key: khchen2025asscc
@@ -94,7 +94,7 @@
   type: 'OJ-CAS'
   abstract: ''
   pdf: example_pdf.pdf
-  html: ''
+  html: 'https://ieeexplore.ieee.org/document/11523507'
   doi: '10.1109/OJCAS.2026.3694454'
 
 - key: philex2026oj-id

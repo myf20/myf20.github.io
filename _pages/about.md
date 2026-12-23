@@ -15,7 +15,7 @@ profile:
     <a href="#">Philex Fan</a>
     <p>Associate Professor</p>
     <p>Yushan Youth Scholar</p>
-    <p>Yu-Jen Scholar</p>
+    <p>Tien-Shou Wu Endowed Chair Professorship</p>
     <p>Room 95603, ChiMei Building</p>
     <p>1 University Rd., East Dist.</p>
     <p>Tainan City 701, Taiwan</p>
