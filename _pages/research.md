@@ -11,6 +11,7 @@ nav: true
 <ul>
     <li> <p>Low-power power management IC for IoT sensors and edge computing</p> </li>
     <li> <p>Fast-transient-response power management IC for mobile devices</p> </li>
+    <li> <p>Integrated voltage regulator</p> </li>
     <li> <p>Galvanic isolation for Silicon Carbide power electronics</p> </li>
     <li> <p>Wireless power transfer rectifier IC</p> </li>
 </ul>
@@ -29,6 +30,7 @@ nav: true
 <a href="#"> High-speed serial links IC </a>
 
 <ul>
+    <li> <p>Ultra-wideband wireline transceiver</p> </li>
     <li> <p>PAM-3 transmitter for USB 4</p> </li>
 </ul>
 

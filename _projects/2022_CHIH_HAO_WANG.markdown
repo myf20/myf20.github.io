@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Chih-Hao Wang
-description: 2022-present
+description: 2022-2026
 img: /assets/img/2022_CHIH_HAO_WANG.jpg
 importance: 1
-category: Current Master student
+category: Alumni
 ---
 
 <div class="row">

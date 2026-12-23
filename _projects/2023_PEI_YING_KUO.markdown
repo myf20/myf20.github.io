@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Pei-Ying Kuo
-description: 2023-present
+description: 2023-2026
 img: /assets/img/2023_PEI_YING_KUO.jpg
 importance: 1
-category: Current Master student
+category: Alumni
 ---
 
 <div class="row">

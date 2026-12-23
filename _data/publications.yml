@@ -1,9 +1,64 @@
-- key: khchen2026esscirc
+- key: ko2026asscc
+  year: 2026
+  title: 'An Ultra-Low 0.6V In-Field Programable All-Core-Device 8kb Metal-Fuse Memory with Program-Success-Detection'
+  authors: 'H.-Y. Ko, C.-H. Wang, P. Fan, Y. Wang, P.-F. F. Yuh, L.-Y. Yeh, G.-H. Li, C.-E. Huang, T.-W. Chiang, L.-C. Tien and T.-Y. J. Chang'
+  conference: '2026 IEEE Asian Solid-State Circuits Conference'
+  type: 'A-SSCC'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: wang2026asscc
+  year: 2026
+  title: 'A 68Gb/s 0.38pJ/bit Single-Ended Asynchronous Simultaneous Bi-Directional Transceiver with Intrinsic-Peaking Hybrid for Die-to-Die Links in 16nm'
+  authors: 'M.-X. Wang, Y.-C. Liu, C.-C. Wang, P. Fan, J.-F. Wu, C.-H. Tu, P.-C. Wu and H.-H. Tsai'
+  conference: '2026 IEEE Asian Solid-State Circuits Conference'
+  type: 'A-SSCC'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: lee2026asscc
+  year: 2026
+  title: 'Parallel Buck-IVR Hybrid Converter Achieving Sub-1% Voltage Droop at 2A/0.8ns Load Steps with Surge-Taper Compensation and Ripple-Aware Load Detection'
+  authors: 'Y. Lee, P. Fan, C.-S. Tsou, K.-H. Chen, T.-J. Liang, Y.-T. Hsieh, Y.-T. Chuang and H.-H. Tsai'
+  conference: '2026 IEEE Asian Solid-State Circuits Conference'
+  type: 'A-SSCC'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: philex2026asscc
+  year: 2026
+  title: 'A Fast-Transient Response SIMO Converter with Maximum 0.89% Voltage Droop at 570mA/4ns Load Step'
+  authors: 'P. Fan, Y. Lee, B.-R. Chen, Y.-F. Chen, C.-H. Wang, K.-H. Chen, T.-J. Liang, Y.-T. Hsieh, Y.-T. Chuang and H.-H. Tsai'
+  conference: '2026 IEEE Asian Solid-State Circuits Conference'
+  type: 'A-SSCC'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: khchen2026asscc
+  year: 2026
+  title: 'An Integrated Least-Mean-Square-Calibrated Capacitive ADC in a Digital Buck Converter Achieving 3.077 mV/ns Dynamic Voltage Tracking and 0.05 mV/mA Load Regulation'
+  authors: 'X.-Q. Wu, C.-W. Cho, M.-Z. Liu, L.-H. Chen, K.-H. Chen, P. M.-Y. Fan, T.-J. Liang and X. Zhu'
+  conference: '2026 IEEE Asian Solid-State Circuits Conference'
+  type: 'A-SSCC'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: khchen2026esserc
   year: 2026
   title: 'Modular Multiphase Voltage Regulator with Cell Stacking and FinFET Stacking Techniques'
   authors: 'Y.-T. Shih, L.-J. Huang, Y.-H. Lin, J.-W. Chang, K.-H. Chen, S.-Y. Peng, S.-H. Hung, P. M.-Y. Fan'
-  conference: '2026 European Solid-State Circuits Conference'
-  type: 'ESSCIRC'
+  conference: '2026 IEEE European Solid-State Electronics Research Conference'
+  type: 'ESSERC'
   abstract: ''
   pdf: example_pdf.pdf
   html: ''
@@ -85,6 +140,39 @@
   pdf: example_pdf.pdf
   html: 'https://ieeexplore.ieee.org/document/10735993'
   doi: '10.1109/TCSI.2024.3447276'
+
+- key: wang2025tjcas-fuse
+  year: 2025
+  title: 'A 1.1 V-Programmable Metal-Fuse Technology With Current-Mode Programming and Program-Guarantee Technique in 28 nm CMOS Technology'
+  authors: 'C.-H. Wang and P. M.-Y. Fan'
+  conference: '2025 Taiwan and Japan Conference on Circuits and Systems'
+  type: 'TJCAS'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: wang2025tjcas-pam3
+  year: 2025
+  title: 'A 36-Gb/s 1.6-pJ/b PAM-3 Transmitter Leveraging Digital Logic Cells and 4-Tap FFE in 22-nm CMOS'
+  authors: 'M.-X. Wang, W.-T. Lin, Y.-C. Liu and M.-Y. Fan'
+  conference: '2025 Taiwan and Japan Conference on Circuits and Systems'
+  type: 'TJCAS'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
+- key: philex2024tjcas
+  year: 2024
+  title: 'A Fast Transient Response Hybrid Single-Inductor Dual-Output Converter with &lt; 1% Under/Overshoot at 570mA Load Change'
+  authors: 'P. Fan and B.-R. Chen'
+  conference: '2024 Taiwan and Japan Conference on Circuits and Systems'
+  type: 'TJCAS'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
 
 - key: anand2021asscc
   year: 2021
@@ -208,6 +296,17 @@
   html: https://ieeexplore.ieee.org/document/7300104
   doi: 10.1109/ECCTD.2015.7300104
 
+- key: tsai2015vlsicad
+  year: 2015
+  title: 'An Adaptive Gate Biasing DC-DC Converter for Thermoelectric Energy Harvesting'
+  authors: 'Y.-L. Tsai, P.-H. Chen, P. M.-Y. Fan and H.-C. Cheng'
+  conference: '2015 VLSI Design/CAD Symposium'
+  type: 'VLSI/CAD'
+  abstract: ''
+  pdf: example_pdf.pdf
+  html: ''
+  doi: ''
+
 - key: chou2013esscirc
   year: 2013
   title: Embedded Fully Self-Biased Switched-Capacitor for Energy and Area-Efficient Cholesteric LCD Drivers
@@ -250,7 +349,7 @@
   abstract: ''
   pdf: example_pdf.pdf
   html: https://sid.onlinelibrary.wiley.com/doi/abs/10.1889/1.3621076
-  doi: doi.org/10.1889/1.3621076
+  doi: 10.1889/1.3621076
 
 - key: shih2011sid
   year: 2011

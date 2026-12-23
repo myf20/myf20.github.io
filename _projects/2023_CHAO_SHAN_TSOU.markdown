@@ -1,10 +1,10 @@
 ---
 layout: page
 title: Chao-Shan Tsou
-description: 2023-present, First job at TSMC
+description: 2023-2026, First job at TSMC
 img: /assets/img/2023_CHAO_SHAN_TSOU.jpg
 importance: 1
-category: Current Master student
+category: Alumni
 ---
 
 <div class="row">
