@@ -15,7 +15,7 @@ category: Current Master student
 
 
 <a href="#"> Name: </a> 
-Jhen-Yi Yan 顏甄誼
+Jhen-Yi Yan 顏禎誼
 
 <a href="#"> Contact Information: </a>
 

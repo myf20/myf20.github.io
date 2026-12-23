@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Pei-Ying Kuo
-description: 2023-2026
+description: 2023-2026, First job at TSMC
 img: /assets/img/2023_PEI_YING_KUO.jpg
 importance: 1
 category: Alumni

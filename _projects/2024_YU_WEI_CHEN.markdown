@@ -15,7 +15,7 @@ category: Current Master student
 
 
 <a href="#"> Name: </a> 
-Yu-Wei Chen 陳昱瑋
+Yu-Wei Chen 陳昱維
 
 <a href="#"> Contact Information: </a>
 

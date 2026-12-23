@@ -15,7 +15,7 @@ category: Researcher
 
 
 <a href="#"> Name: </a> 
-Thi-Thuy Nguyen 阮式垂
+Thi-Thuy Nguyen 阮氏垂
 
 <a href="#"> Contact Information: </a>
 

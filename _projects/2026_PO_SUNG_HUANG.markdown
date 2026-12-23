@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Po-Sung Huang
-description:
+description: 2026-present
 importance: 1
 category: Current Master student
 ---

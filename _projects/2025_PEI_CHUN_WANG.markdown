@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Pei-Chun Wang
-description:
+description: 2025-present
 importance: 1
 category: Current Master student
 ---

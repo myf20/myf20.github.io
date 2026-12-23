@@ -15,7 +15,7 @@ category: Current Master student
 
 
 <a href="#"> Name: </a> 
-Yi-Shiang Chang 張翼翔
+Yi-Shiang Chang 張翼祥
 
 <a href="#"> Contact Information: </a>
 
